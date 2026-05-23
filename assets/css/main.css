@@ -1,0 +1,52 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
+html, body, #__nuxt {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+  color: #1a1a1a;
+}
+
+/* Custom Element Plus Overrides to match Myna UI aesthetics */
+.el-button--primary {
+  --el-button-bg-color: #5555e8 !important;
+  --el-button-border-color: #5555e8 !important;
+  --el-button-hover-bg-color: #4a4ad4 !important;
+  --el-button-hover-border-color: #4a4ad4 !important;
+}
+
+.el-input__wrapper {
+  box-shadow: 0 0 0 1px #e2e8f0 inset !important;
+  border-radius: 8px !important;
+}
+
+.el-input__wrapper.is-focus {
+  box-shadow: 0 0 0 1px #5555e8 inset !important;
+}
+
+/* Sleek custom scrollbar style for all scrollable elements across the app */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 9999px;
+  transition: background 0.2s ease;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #94a3b8;
+}
+
+/* Firefox compatibility */
+* {
+  scrollbar-width: thin;
+  scrollbar-color: #cbd5e1 transparent;
+}
